@@ -175,3 +175,4 @@ command -v direnv &>/dev/null && eval "$(direnv hook zsh)"
 # Machine-specific Local Overrides
 # ==============================================================================
 [ -f "$HOME/.zshrc.local" ] && source "$HOME/.zshrc.local"
+eval "$(goenv init -)"

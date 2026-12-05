@@ -4,13 +4,13 @@
 
 # Global defaults
 Host *
-  AddKeysToAgent yes
-  UseKeychain yes
-  ForwardAgent yes
-  ServerAliveInterval 30
-  ServerAliveCountMax 6
-  ConnectTimeout 15
-  SendEnv LANG LC_*
+    AddKeysToAgent yes
+    UseKeychain yes
+    ForwardAgent yes
+    ServerAliveInterval 30
+    ServerAliveCountMax 6
+    ConnectTimeout 15
+    SendEnv LANG LC_*
 
 # Include local machine configuration if present (keys/passwords/local overrides)
 Include ~/.ssh/config.local
@@ -66,6 +66,12 @@ Host 147.93.118.241 bolvs-server
     IdentityFile ~/.ssh/id_bolvs_server
     IdentitiesOnly yes
 
+Host bolvs-rental
+    HostName 179.67.232.182
+    User root
+    IdentityFile ~/.ssh/id_bolvsrental
+    IdentitiesOnly yes
+
 Host 76.13.37.199
     HostName 76.13.37.199
     User root
@@ -76,7 +82,6 @@ Host nkwabyte
     User root
     IdentityFile ~/.ssh/id_nkwabyte_hostinger
     IdentitiesOnly yes
-
 
 # Ubuntu Rail Gateway
 Host ubuntu-rail
